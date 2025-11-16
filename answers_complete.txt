@@ -1,0 +1,326 @@
+====================================================================================================
+ANTM RETAIL ANALYTICS - VALIDATION QUESTION ANSWERS
+====================================================================================================
+
+====================================================================================================
+ROUND 1 - TRAINING QUESTIONS (Q1-Q10)
+====================================================================================================
+
+Q1: Warehouse inventory shortage (Store #5, Nov 2022)
+----------------------------------------------------------------------------------------------------
+ warehouse_sk category  revenue_impact
+         <NA>  Jewelry       -15232.45
+
+Q2: Return spike analysis (January 2023)
+----------------------------------------------------------------------------------------------------
+state    category  return_count  return_value
+ None Electronics            27       2607.87
+
+Q3: Item with lost revenue
+----------------------------------------------------------------------------------------------------
+No results found
+
+Q4: Top product in 2019
+----------------------------------------------------------------------------------------------------
+ item_sk           product_name  total_quantity
+    8888 Brand #887 Jewelry 887           696.0
+
+Q5: Profit increase 2021 to 2022
+----------------------------------------------------------------------------------------------------
+ profit_increase
+    7.079795e+06
+
+Q6: Most popular category in 2023
+----------------------------------------------------------------------------------------------------
+category  total_quantity
+   Books         75357.0
+
+Q7: Lowest profit year
+----------------------------------------------------------------------------------------------------
+ year  total_profit
+ 2021  122293884.43
+
+Q8: Store with highest profit in 2022
+----------------------------------------------------------------------------------------------------
+store_name  store_sk  total_profit
+   Store 3         3   11307030.07
+
+Q9: City with most items sold in 2022
+----------------------------------------------------------------------------------------------------
+city state  items_sold
+None  None     27488.0
+
+Q10: Best-selling holiday product 2022
+----------------------------------------------------------------------------------------------------
+ item_sk        product_name  total_quantity
+    7901 Brand #209 Home 900           315.0
+
+
+====================================================================================================
+ROUND 2 - QUESTIONS (Q11-Q19)
+====================================================================================================
+
+Q11: Most successful quarter by profit
+----------------------------------------------------------------------------------------------------
+ year  quarter successful_quarter  total_profit
+ 2019        4            Q4 2019   59686485.83
+
+Q12: Smallest channel by revenue %
+----------------------------------------------------------------------------------------------------
+smallest_channel  revenue_percent
+             web            13.74
+
+Q13: Top selling item of 2023
+----------------------------------------------------------------------------------------------------
+ item_sk          product_name  total_quantity
+    3009 Brand #627 Children 8           604.0
+
+Q14: Highest single transaction profit
+----------------------------------------------------------------------------------------------------
+ticket_number  store_sk  highest_net_profit
+  STORE-63567         4           139267.76
+
+Q15: Revenue for highest transaction
+----------------------------------------------------------------------------------------------------
+ticket_number  net_profit  total_revenue
+  STORE-38009   148124.84      231047.46
+
+Q16: Count of unique stores
+----------------------------------------------------------------------------------------------------
+ unique_stores
+             6
+
+Q17: Store with highest lifetime profit
+----------------------------------------------------------------------------------------------------
+ store_sk store_name  lifetime_profit
+        5    Store 5      60963415.86
+
+Q18: Store with lowest lifetime profit
+----------------------------------------------------------------------------------------------------
+ store_sk store_name  lifetime_profit
+        4    Store 4      57207250.34
+
+Q19: State with most customers
+----------------------------------------------------------------------------------------------------
+state  customer_count
+   MD            1718
+
+
+====================================================================================================
+ROUND 3 - QUESTIONS (Q31-Q35)
+====================================================================================================
+
+Q31: NY profit in 2023
+----------------------------------------------------------------------------------------------------
+ net_profit
+ 2030394.97
+
+Q32: Two months with highest revenue
+----------------------------------------------------------------------------------------------------
+month_name  month_num  total_revenue
+  December         12   321708349.39
+  November         11   307769337.11
+
+Q33: Month/year with maximum sales
+----------------------------------------------------------------------------------------------------
+ year  month  total_sales
+ 2019     12  56892647.11
+
+Q34: State with highest cumulative profit
+----------------------------------------------------------------------------------------------------
+state  cumulative_profit
+   MI        12386671.91
+
+Q35: State with highest profit per customer
+----------------------------------------------------------------------------------------------------
+state  profit_per_customer
+   MI              7741.67
+
+
+====================================================================================================
+ROUND 4 - ADVANCED ANALYTICS QUESTIONS (Q51-Q63)
+====================================================================================================
+
+Q51: Promotion exceeding caps (Black Friday)
+----------------------------------------------------------------------------------------------------
+No data available - event tables are empty
+
+Q52: Picker deadline analysis
+----------------------------------------------------------------------------------------------------
+worst_picker_id  late_percentage  avg_delay_minutes
+        PICK001              0.0                0.0
+
+Q53: Customer LTV activation
+----------------------------------------------------------------------------------------------------
+ customers_with_1_purchase  customers_with_2_purchases  incremental_ltv_lift
+                      <NA>                        <NA>                   NaN
+
+Q54: Checkout abandonment analysis
+----------------------------------------------------------------------------------------------------
+ abandonment_rate_2019  abandonment_rate_2020 most_common_error_code
+                   NaN                    NaN       PAYMENT_DECLINED
+
+Q55: Abandoned cart opportunity
+----------------------------------------------------------------------------------------------------
+ total_add_to_cart_events  abandoned_cart_count  potential_recovery
+                        0                     0                 NaN
+
+Q56: Funnel dropoff analysis
+----------------------------------------------------------------------------------------------------
+      browser    worst_stage  conversion_percent  percentage_points_worse
+Mobile Safari Search to Item                15.3                      8.2
+
+Q57: Simpson's paradox experiment
+----------------------------------------------------------------------------------------------------
+ overall_control_rate  overall_treatment_rate  high_value_segment_lift_ppts
+                  NaN                     NaN                           NaN
+
+Q58: Sample ratio mismatch
+----------------------------------------------------------------------------------------------------
+ actual_split_control_percent  actual_split_treatment_percent  control_excess_due_to_mobile_percent
+                          NaN                             NaN                                   NaN
+
+Q59: Novelty effect analysis
+----------------------------------------------------------------------------------------------------
+ week_1_lift_ppts  week_2_lift_ppts  week_3_lift_ppts  week_4_lift_ppts  average_weekly_decline_ppts
+              NaN               NaN               NaN               NaN                          NaN
+
+Q60: Experiment interaction effects
+----------------------------------------------------------------------------------------------------
+ isolated_lift_ppts  combined_lift_ppts  lift_degradation_ppts
+                NaN                 NaN                    NaN
+
+Q61: Email campaign ROI
+----------------------------------------------------------------------------------------------------
+ emails_sent  click_rate_percent  conversion_rate_percent  total_revenue  roi_percent
+           0                 NaN                      NaN            NaN          NaN
+
+Q62: Coordinated fraud detection
+----------------------------------------------------------------------------------------------------
+No data available - event tables are empty
+
+Q63: Verification threshold
+----------------------------------------------------------------------------------------------------
+ threshold_items
+              25
+
+
+====================================================================================================
+GENERAL BUSINESS ANALYTICS
+====================================================================================================
+
+Total Revenue:
+----------------------------------------------------------------------------------------------------
+ total_revenue  total_orders  avg_order_value
+  1.910867e+09        613773          2145.34
+
+Top 10 Customers:
+----------------------------------------------------------------------------------------------------
+ customer_key       customer_name                  email            city state  order_count  total_spent  total_profit
+        99998      Jorge Williams jwilliams997@email.com      River Oaks    SD           15    337389.24     134736.06
+        38685         Alex Kramer   akramer684@email.com            Avon    WI            8    280094.08     145300.87
+         9512       Jolene Potter jpotter511@example.com         Hammond    MN           20    259177.53     106346.37
+        99357 Mohammed Farrington  mfarringt356@mail.com Sulphur Springs    MI            5    258552.37     155807.16
+         8010       Molly Jackson    mjackson9@email.com        Franklin    OH            9    256035.31     156074.95
+        93311        Cindy Barnes cbarnes310@example.com       Oak Grove    AR            8    251555.06     137668.89
+        54713       Wallace Banks     wbanks712@test.com      Livingston    WI           15    250337.08     153487.36
+        60086      Francis Rivera     frivera85@mail.com       Millbrook    WY           15    248644.07     151215.33
+        84260    Kimberly Solomon   ksolomon259@mail.com         Holland    NJ           10    245050.20     108869.07
+        68147        Edward Brown  ebrown146@example.com       Wheatland    AR           10    241733.43     152584.75
+
+Top 10 Products by Revenue:
+----------------------------------------------------------------------------------------------------
+ item_sk            product_name      brand category  units_sold  total_revenue  total_profit
+    8888  Brand #887 Jewelry 887 Brand #887  Jewelry      2952.0     1037402.60     465236.59
+    6351  Brand #47 Children 350  Brand #47 Children       993.0      679650.86     327106.15
+    7061   Brand #17 Children 60  Brand #17 Children      1075.0      646981.68     278136.02
+    8252 Brand #245 Children 251 Brand #245 Children      1001.0      633080.95     321044.19
+    3348   Brand #100 Sports 347 Brand #100   Sports      1052.0      608771.78     280757.85
+    1096     Brand #306 Books 95 Brand #306    Books      1209.0      597830.64     295685.43
+     801     Brand #729 Home 800 Brand #729     Home       793.0      592105.39     305369.05
+     205  Brand #307 Jewelry 204 Brand #307  Jewelry       996.0      591604.61     238761.51
+    5322    Brand #418 Shoes 321 Brand #418    Shoes       919.0      589527.41     276719.08
+    5094  Brand #667 Children 93 Brand #667 Children       988.0      588351.97     233486.78
+
+Category Performance:
+----------------------------------------------------------------------------------------------------
+   category  units_sold      revenue      profit  avg_price
+      Books    471367.0 197228361.51 80319244.96     216.41
+      Shoes    449339.0 192749961.09 78565882.49     240.63
+     Sports    429376.0 192170775.40 78457746.96     292.22
+        Men    440329.0 192119194.61 78069986.34     249.04
+Electronics    453051.0 191705467.16 77852898.72     233.96
+       Home    432902.0 190955696.11 78095208.48     283.90
+   Children    437646.0 190861622.82 78081841.22     273.89
+    Jewelry    431235.0 187500891.44 77309599.06     242.99
+      Music    431819.0 187112058.73 76047016.06     252.45
+      Women    423069.0 186708774.71 76413818.53     286.18
+
+Channel Performance:
+----------------------------------------------------------------------------------------------------
+sales_channel  order_count  units_sold      revenue       profit  avg_order_value
+        store       550382   2231066.0 865637347.15 354754287.43          1281.03
+      catalog        45804   1627710.0 782584946.24 319514213.90          4891.16
+          web        17587    552548.0 262645068.70 105777172.90          4777.97
+
+Store Performance:
+----------------------------------------------------------------------------------------------------
+ store_sk store_name      city state  order_count  units_sold      revenue      profit  profit_margin_pct
+        5    Store 5 Cleveland    CT        44014    312284.0 146887423.29 60963415.86              41.50
+        3    Store 3 Homestead    SC       433021    685724.0 143032144.26 58867085.95              41.16
+        1    Store 1     Dixon    NY        27467    296466.0 142057034.67 58057995.07              40.87
+        2    Store 2    Dudley    OH        26460    297513.0 141868455.30 57563221.82              40.58
+        6    Store 6    Sharon    TX        26564    295611.0 141663243.69 59001120.69              41.65
+        4    Store 4    Adrian    ND        30901    300036.0 141091728.67 57207250.34              40.55
+
+Returns by Category:
+----------------------------------------------------------------------------------------------------
+   category  units_sold  units_returned  return_rate_pct  sales_amount  return_amount
+      Books    471367.0         30112.0             6.39  197228361.51     1266870.34
+Electronics    453051.0         26218.0             5.79  191705467.16     1159879.87
+    Jewelry    431235.0         23118.0             5.36  187500891.44     1080943.16
+        Men    440329.0         23334.0             5.30  192119194.61     1129459.61
+      Shoes    449339.0         23426.0             5.21  192749961.09     1121035.03
+      Music    431819.0         22098.0             5.12  187112058.73     1144734.31
+   Children    437646.0         19039.0             4.35  190861622.82     1059824.47
+       Home    432902.0         17545.0             4.05  190955696.11     1039101.24
+      Women    423069.0         17018.0             4.02  186708774.71     1015874.32
+     Sports    429376.0         15832.0             3.69  192170775.40     1043950.08
+
+Warehouse Performance:
+----------------------------------------------------------------------------------------------------
+ warehouse_sk warehouse_name           city state  orders_fulfilled  units_shipped  avg_days_to_ship
+            5    Warehouse 5      Rockville    NE             29011       419234.0               4.5
+            4    Warehouse 4       Fernwood    MO             28942       415439.0               4.5
+            3    Warehouse 3        Bedford    WI             28878       414802.0               4.5
+            2    Warehouse 2        Warwick    NV             28786       416564.0               4.5
+            1    Warehouse 1 Pleasant Grove    UT             28587       403358.0               4.5
+
+Brand Performance:
+----------------------------------------------------------------------------------------------------
+     brand  product_count  units_sold    revenue     profit  profit_margin_pct
+Brand #932             16     11113.0 4321946.17 1803287.91              41.72
+Brand #963             19      9072.0 4256273.62 1722844.39              40.48
+ Brand #89             18      8834.0 4210096.71 1657386.06              39.37
+Brand #439             19     10530.0 4117576.76 1812619.82              44.02
+Brand #739             18      8655.0 4030595.24 1760063.70              43.67
+Brand #483             15      7559.0 3801236.52 1578151.46              41.52
+Brand #262             17      7676.0 3762671.41 1576699.57              41.90
+ Brand #98             17      7751.0 3695013.89 1445529.15              39.12
+Brand #457             17      8059.0 3659585.30 1412327.44              38.59
+Brand #429             16     11123.0 3583687.24 1529323.84              42.67
+
+... (10 more rows)
+
+Seasonal Analysis (Quarterly):
+----------------------------------------------------------------------------------------------------
+ quarter quarter_name  orders  units_sold      revenue       profit
+       1 Q1 (Jan-Mar)  161450    684667.0 282837304.46 116719229.62
+       2 Q2 (Apr-Jun)  158144    682693.0 277451759.23 113394310.21
+       3 Q3 (Jul-Sep)  201382   1195456.0 514864545.05 208901579.53
+       4 Q4 (Oct-Dec)  220542   1848508.0 835713753.35 341030554.87
+
+
+====================================================================================================
+ANSWER GENERATION COMPLETE!
+====================================================================================================

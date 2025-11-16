@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(streamlit run:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m streamlit:*)",
+      "Bash(python:*)",
+      "Bash(Select-String -Pattern \"(Q[0-9]+:|ERROR|No data|threshold)\" -Context 0,1)",
+      "Bash(answers_complete.txt)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
